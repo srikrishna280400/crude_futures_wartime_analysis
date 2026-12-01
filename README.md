@@ -8,10 +8,10 @@ Broken into the anatomy a PM would actually write:
 - From-state → to-state: from "every morning re-deriving context from news headlines, gut feel, and scattered charts — decisions with zero statistical memory" → to "one page: today's situation matched against history, with an honest confidence label on every call"
 - Why this is the right outcome (the strategic call): P&L can't be promised — markets are partly manipulated. So the outcome is defined on the controllable layer: decision quality infrastructure. 
 - Measurable conditions of success:
-  a. Every daily decision is backed by a matched historical situation with a stated hit-rate — not a vibe
-  b. The advice stream has a public, growing track record (every past call scored against what actually happened)
-  c. Trust metric: the system's "I don't know" days are as visible as its confident days
-  d. Time-to-decision: minutes, not hours of chart-staring
+  - a. Every daily decision is backed by a matched historical situation with a stated hit-rate — not a vibe
+  - b. The advice stream has a public, growing track record (every past call scored against what actually happened)
+  - c. Trust metric: the system's "I don't know" days are as visible as its confident days
+  - d. Time-to-decision: minutes, not hours of chart-staring
 - The product line drawn (and defended): decision-support, never an oracle. Saying "price will hit X" is a broken promise by design; "in situations like today's, this happened 63% of the time" is a promise the product can keep — forever.
 
 
